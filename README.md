@@ -234,11 +234,15 @@ Currently, I'm focused on:
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jayeshsarode&show_icons=true&theme=tokyonight&bg_color=1a1a2e&title_color=667eea&icon_color=667eea&hide_border=true)](https://github.com/jayeshsarode)
+<img src="https://github-readme-stats.vercel.app/api?username=jayeshsarode25&show_icons=true&theme=tokyonight&bg_color=1a1a2e&title_color=667eea&icon_color=667eea&hide_border=true&cache_seconds=86400" />
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=jayeshsarode&theme=tokyonight&background=1a1a2e&border=667eea&stroke=667eea&ring=667eea&fire=667eea&currStreakLabel=667eea)](https://github.com/jayeshsarode)
+<br/>
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jayeshsarode&layout=compact&theme=tokyonight&bg_color=1a1a2e&title_color=667eea&text_color=ffffff&hide_border=true)](https://github.com/jayeshsarode)
+<img src="https://streak-stats.demolab.com?user=jayeshsarode25&theme=tokyonight&background=1a1a2e&border=667eea&stroke=667eea&ring=667eea&fire=667eea&currStreakLabel=667eea" />
+
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayeshsarode25&layout=compact&theme=tokyonight&bg_color=1a1a2e&title_color=667eea&text_color=ffffff&hide_border=true&cache_seconds=86400" />
 
 </div>
 
